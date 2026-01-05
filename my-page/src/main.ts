@@ -1,11 +1,6 @@
 import { bootstrapApplication } from '@angular/platform-browser';
-import { Component } from '@angular/core';
+import { appConfig } from './app/app.config';
+import { AppComponent } from './app/app.component';
 
-@Component({
-  selector: 'app-root',
-  standalone: true,
-  template: `<h1>Hello, World!</h1>`
-})
-class App {}
-
-bootstrapApplication(App);
+bootstrapApplication(AppComponent, appConfig)
+  .catch((err) => console.error(err));
