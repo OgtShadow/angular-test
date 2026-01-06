@@ -1,0 +1,40 @@
+@import url('../../styles/variables.css');
+.navbar {
+  display: flex;
+  align-items: center;
+  padding: 15px 30px;
+}
+
+.navbar-brand a {
+  font-size: 2em;
+  font-weight: bold;
+  text-decoration: none;
+  color: hsl(var(--base-palette), 100%);
+}
+
+.navbar-brand a:hover {
+  text-shadow: 5px 0px 20px hsl(var(--base-palette), 50%);
+}
+
+.navbar-nav {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-item {
+  margin-left: 20px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: hsl(var(--base-palette), 90%);
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+.nav-link:hover {
+  background-color: hsl(var(--base-palette), 25%);
+}

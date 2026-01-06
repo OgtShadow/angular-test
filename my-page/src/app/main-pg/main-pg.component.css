@@ -1,0 +1,21 @@
+@import url('../../styles/variables.css');
+
+.main-pg-container {
+  text-align: center;
+  margin-top: 50px;
+}
+h1 {
+  font-size: 4em;
+  margin-bottom: 10px;
+}
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 1.2em;
+  color: hsl(var(--base-palette), 100%);
+  background-color: hsl(var(--base-palette), 30%);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}

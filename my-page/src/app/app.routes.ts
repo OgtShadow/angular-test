@@ -1,6 +1,9 @@
 import { Routes } from '@angular/router';
-import { HelloWorldComponent } from './hello-world/hello-world.component';
+import { ContentComponent } from './content/content.component';
+import { AboutComponent } from './about/about.component';
+import { MainPgComponent } from './main-pg/main-pg.component';
 
 export const routes: Routes = [
-    { path: '', component: HelloWorldComponent }
+  { path: '', component: MainPgComponent },
+  { path: 'about', component: AboutComponent }
 ];

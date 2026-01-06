@@ -1,1 +1,9 @@
-/* Styles for AppComponent */
+
+:host {
+  display: block;
+  min-height: 100vh;
+  width: 100%;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom, hsl(var(--base-palette), 23%), hsl(var(--base-palette), 0%));
+  background-attachment: fixed;
+}
